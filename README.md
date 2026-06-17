@@ -1,4 +1,4 @@
-# Hi there, I'm Lachie D'Souza 👋
+# Hi I'm Lachie D'Souza 👋
 
 <h3 align="center">Data Science & Analytics | Financial Risk | Perth, WA</h3>
 
@@ -13,7 +13,7 @@
 
 ---
 
-## 🚀 About Me
+## About Me
 
 I'm a Master of Data Science student at UWA with a background in Actuarial Science and two years at PwC in Risk & Control Assurance across ASX-listed clients in mining, energy, and financial services.
 
@@ -23,7 +23,7 @@ Now I focus on applying data science to financial problems and building models t
 
 ---
 
-## 🔭 What I'm Currently Working On
+## What I'm Currently Working On
 
 - **Credit Risk Scorecard** — Logistic regression scorecard on Lending Club data replicating a retail bank's loan approval process (ROC-AUC: 0.71, 5-tier scorecard)
 - **ASX Equity Analysis Dashboard** — Interactive dashboard for ASX stock performance and sector analysis
@@ -31,7 +31,7 @@ Now I focus on applying data science to financial problems and building models t
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Advanced feature engineering for financial ML (WoE encoding, IV selection)
 - Time series forecasting for equity data
@@ -39,7 +39,7 @@ Now I focus on applying data science to financial problems and building models t
 
 ---
 
-## 🛠️ Technical Skillset
+## Technical Skillset
 
 **Data Science & Machine Learning**
 
